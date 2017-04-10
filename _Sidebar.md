@@ -1,4 +1,2 @@
-# Pages
-
-# Releases
+## Releases
 v1.0
